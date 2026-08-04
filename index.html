@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali Deveci — Bilgisayar Mühendisi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a href="#top" class="logo">AD<span class="logo-dot">.</span></a>
+  <nav class="main-nav">
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#beceriler">Beceriler</a>
+    <a href="#egitim">Eğitim</a>
+    <a href="#gonullu">Gönüllü</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#iletisim" class="nav-cta">İletişim</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">FIG. 00 — GİRİŞ</p>
+      <h1>Ali Deveci</h1>
+      <p class="hero-role">Bilgisayar Mühendisliği Öğrencisi</p>
+      <p class="hero-desc">
+        Bursa Teknik Üniversitesi'nde 4. sınıf öğrencisiyim. Çalışmayı seven,
+        öğrenmeye açık ve sorumluluk bilinci yüksek biriyim. Kendimi sürekli
+        geliştirerek bilişim teknolojileri alanında uzmanlaşmayı ve gerçek dünya
+        problemlerine değer katan çözümler üretmeyi hedefliyorum.
+      </p>
+      <div class="hero-actions">
+        <a href="#projeler" class="btn btn-primary">Projelerimi Gör</a>
+        <a href="https://github.com/alidvc" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Profilim</a>
+      </div>
+      <div class="hero-meta">
+        <span>Bursa, Türkiye</span>
+        <span class="dot-sep">•</span>
+        <span>2.98 / 4.00 GPA</span>
+        <span class="dot-sep">•</span>
+        <span>2022 – 2027</span>
+      </div>
+    </div>
+
+    <div class="hero-diagram" role="img" aria-label="Ali'nin uzmanlık alanlarını gösteren devre şeması: Web, Mobil, Sistem, Veri, Backend">
+      <svg viewBox="0 0 480 480" class="circuit-svg">
+        <g class="traces">
+          <path class="trace" d="M240,240 L240,80" />
+          <path class="trace" d="M240,240 L390,150" />
+          <path class="trace" d="M240,240 L390,330" />
+          <path class="trace" d="M240,240 L240,400" />
+          <path class="trace" d="M240,240 L90,330" />
+          <path class="trace" d="M240,240 L90,150" />
+        </g>
+        <g class="nodes">
+          <circle cx="240" cy="240" r="46" class="node node-center"/>
+          <text x="240" y="235" class="node-label center-label">AD</text>
+          <text x="240" y="253" class="node-sub">ENGINEER</text>
+
+          <g class="skill-node" data-pos="top">
+            <circle cx="240" cy="80" r="30" class="node"/>
+            <text x="240" y="85" class="node-label">WEB</text>
+          </g>
+          <g class="skill-node" data-pos="tr">
+            <circle cx="390" cy="150" r="30" class="node"/>
+            <text x="390" y="155" class="node-label">MOBİL</text>
+          </g>
+          <g class="skill-node" data-pos="br">
+            <circle cx="390" cy="330" r="30" class="node"/>
+            <text x="390" y="335" class="node-label">BACKEND</text>
+          </g>
+          <g class="skill-node" data-pos="bottom">
+            <circle cx="240" cy="400" r="30" class="node"/>
+            <text x="240" y="405" class="node-label">SİSTEM</text>
+          </g>
+          <g class="skill-node" data-pos="bl">
+            <circle cx="90" cy="330" r="30" class="node"/>
+            <text x="90" y="335" class="node-label">VERİ</text>
+          </g>
+          <g class="skill-node" data-pos="tl">
+            <circle cx="90" cy="150" r="30" class="node"/>
+            <text x="90" y="155" class="node-label">DİL</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- HAKKIMDA -->
+  <section id="hakkimda" class="section">
+    <p class="eyebrow">FIG. 01 — HAKKIMDA</p>
+    <div class="section-grid">
+      <h2>Kod yazarken bile<br>öğrenmeye devam ederim.</h2>
+      <div class="section-body">
+        <p>
+          Bursa Teknik Üniversitesi Bilgisayar Mühendisliği bölümünde 4. sınıf
+          öğrencisiyim. Çalışmayı seven, öğrenmeye açık ve sorumluluk bilinci
+          yüksek biriyim.
+        </p>
+        <p>
+          Kendimi sürekli geliştirerek bilişim teknolojileri alanında
+          uzmanlaşmayı ve gerçek dünya problemlerine değer katan çözümler
+          üretmeyi hedefliyorum. Web'den mobil geliştirmeye, sistem
+          programlamadan veri analizine kadar geniş bir yelpazede çalışmaktan
+          keyif alıyorum.
+        </p>
+        <div class="fact-strip">
+          <div class="fact"><span class="fact-num">4</span><span class="fact-label">Sınıf</span></div>
+          <div class="fact"><span class="fact-num">9+</span><span class="fact-label">Teknoloji</span></div>
+          <div class="fact"><span class="fact-num">1</span><span class="fact-label">Dil (İngilizce)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BECERİLER -->
+  <section id="beceriler" class="section">
+    <p class="eyebrow">FIG. 02 — BECERİLER</p>
+    <h2>Araç kutusu</h2>
+    <div class="skills-board">
+      <div class="skill-group">
+        <h3><span class="skill-index">01</span>Programlama Dilleri</h3>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">Java</span>
+          <span class="chip">C</span>
+          <span class="chip">C#</span>
+          <span class="chip">PHP</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span class="skill-index">02</span>Web</h3>
+        <div class="chip-row">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span class="skill-index">03</span>Mobil</h3>
+        <div class="chip-row">
+          <span class="chip">Swift</span>
+          <span class="chip">SwiftUI</span>
+          <span class="chip">Flutter</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span class="skill-index">04</span>Veri & Analiz</h3>
+        <div class="chip-row">
+          <span class="chip">SQL</span>
+          <span class="chip">SPSS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span class="skill-index">05</span>Sistem & Diğer</h3>
+        <div class="chip-row">
+          <span class="chip">Linux</span>
+          <span class="chip">Ofis Programları</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><span class="skill-index">06</span>Dil</h3>
+        <div class="chip-row">
+          <span class="chip">İngilizce</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EĞİTİM -->
+  <section id="egitim" class="section">
+    <p class="eyebrow">FIG. 03 — EĞİTİM</p>
+    <h2>Eğitim geçmişi</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2022 — 2027</span>
+          <h3>Bursa Teknik Üniversitesi</h3>
+          <p>Bilgisayar Mühendisliği · Genel Not Ortalaması: 2.98 / 4.00</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2018 — 2022</span>
+          <h3>Konya Mahmut Sami Ramazanoğlu Anadolu İmam Hatip Lisesi</h3>
+          <p>Mezuniyet Ortalaması: 94</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GÖNÜLLÜ ÇALIŞMA -->
+  <section id="gonullu" class="section">
+    <p class="eyebrow">FIG. 04 — GÖNÜLLÜ ÇALIŞMA</p>
+    <h2>Bilgiyi aktarmak</h2>
+    <div class="volunteer-card">
+      <div class="volunteer-head">
+        <h3>T3 Vakfı — Deneyap Proje Danışmanlığı</h3>
+        <span class="volunteer-date">Nisan 2026 — Ekim 2026</span>
+      </div>
+      <p>
+        Deneyap Teknoloji Atölyelerinde eğitim görmüş ortaokul ve lise
+        öğrencilerine, proje geliştirme aşamalarında gönüllü danışmanlık
+        yapıyorum.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJELER -->
+  <section id="projeler" class="section">
+    <p class="eyebrow">FIG. 05 — PROJELER</p>
+    <div class="projects-head">
+      <h2>GitHub'dan canlı akış</h2>
+      <a href="https://github.com/alidvc" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Tüm profili gör →</a>
+    </div>
+    <p id="projectsStatus" class="projects-status">Depolar yükleniyor…</p>
+    <div id="projectsGrid" class="projects-grid"></div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="section section-contact">
+    <p class="eyebrow">FIG. 06 — İLETİŞİM</p>
+    <h2>Birlikte bir şeyler inşa edelim</h2>
+    <p class="contact-lead">Bir proje, staj fırsatı ya da sadece merhaba demek için ulaşabilirsin.</p>
+    <div class="contact-grid">
+      <a href="mailto:alidevecirecai@gmail.com" class="contact-card">
+        <span class="contact-label">E-posta</span>
+        <span class="contact-value">alidevecirecai@gmail.com</span>
+      </a>
+      <a href="tel:+905347698232" class="contact-card">
+        <span class="contact-label">Telefon</span>
+        <span class="contact-value">+90 534 769 8232</span>
+      </a>
+      <a href="https://github.com/alidvc" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/alidvc</span>
+      </a>
+      <a href="https://www.linkedin.com/in/ali-deveci-8a1182312/" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">Ali Deveci</span>
+      </a>
+      <div class="contact-card contact-static">
+        <span class="contact-label">Konum</span>
+        <span class="contact-value">Bursa, Türkiye</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> Ali Deveci</span>
+  <span class="footer-sep">·</span>
+  <span>Bilgisayar Mühendisliği Öğrencisi</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

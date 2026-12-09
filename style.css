@@ -476,42 +476,9 @@ main{ max-width: var(--max-w); margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3r
 }
 .footer-sep{ color: var(--accent); }
 
-/* ---------- Scroll scene (parçacık sahnesi) ---------- */
-.scene-canvas{
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.6;
-}
-
-/* ---------- Bölüm belirme ---------- */
-.section.reveal{
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-.section.reveal.is-visible{ opacity: 1; transform: none; }
-
-/* ---------- Başlık decode efekti ---------- */
-.is-decoding{
-  color: transparent;
-  -webkit-text-stroke: 1px var(--text);
-  text-shadow: 0 0 18px rgba(232,163,61,0.25);
-}
-.is-decoded{
-  animation: decode-fill 0.6s ease forwards;
-}
-@keyframes decode-fill{
-  from{ color: transparent; -webkit-text-stroke: 1px var(--text); text-shadow: 0 0 18px rgba(232,163,61,0.35); }
-  to  { color: var(--text); -webkit-text-stroke: 0 transparent; text-shadow: none; }
-}
-
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior: auto; }
-  .scene-canvas{ display: none; }
-  .section.reveal{ opacity: 1; transform: none; transition: none; }
   .trace{ animation: none; }
   .btn:hover, .project-card:hover, .contact-card:hover{ transform: none; }
 }
@@ -528,7 +495,6 @@ a:focus-visible, .btn:focus-visible, .nav-toggle:focus-visible{
   .hero-diagram{ order: -1; max-width: 340px; margin: 0 auto 1rem; }
   .section-grid{ grid-template-columns: 1fr; }
   .skills-board{ grid-template-columns: 1fr; }
-  .scene-canvas{ opacity: 0.3; }  /* mobilde metnin önüne geçmesin */
 }
 
 @media (max-width: 720px){

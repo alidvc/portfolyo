@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0E1613"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#2A3833" stroke-width="2"/>
+  <text x="29" y="42" text-anchor="middle" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#F1EEE4">AD</text>
+  <circle cx="51" cy="40" r="4" fill="#E8A33D"/>
+</svg>

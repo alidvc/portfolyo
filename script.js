@@ -24,20 +24,34 @@ mainNav.querySelectorAll('a').forEach(link => {
 const GITHUB_USERNAME = 'alidvc';
 const MAX_REPOS = 6;
 
+// Öne çıkarmak istediğin depoların adlarını buraya yaz (GitHub'daki adıyla).
+// Bunlar her zaman en başta, bu sırayla gösterilir; kalan yerler en son
+// güncellenen depolarla doldurulur. Boş bırakırsan sadece güncellik sırası kullanılır.
+const PINNED_REPOS = [
+  // 'proje-adi-1',
+  // 'proje-adi-2',
+];
+
 const projectsGrid = document.getElementById('projectsGrid');
 const projectsStatus = document.getElementById('projectsStatus');
 
 const langColors = {
-  JavaScript: '#E8A33D',
-  Python: '#4FA1C9',
-  Swift: '#E8A33D',
-  HTML: '#4FA1C9',
-  CSS: '#E8A33D',
-  Java: '#4FA1C9',
-  PHP: '#4FA1C9',
-  'C#': '#E8A33D',
-  C: '#4FA1C9',
-  Dart: '#4FA1C9'
+  // Her dile ayrı renk; koyu zeminde okunacak, sitenin paletine yakın tonlar
+  JavaScript: '#E8C547',
+  TypeScript: '#4F8FD6',
+  Python: '#5BA3D9',
+  Swift: '#F07A4A',
+  HTML: '#E5694A',
+  CSS: '#9A7BE0',
+  Java: '#C98A4B',
+  PHP: '#8C93D9',
+  'C#': '#6FBF73',
+  C: '#A3B1BA',
+  'C++': '#E06C9F',
+  Dart: '#3FC1C9',
+  Kotlin: '#B07CE8',
+  Shell: '#8FD16A',
+  'Jupyter Notebook': '#E8A33D'
 };
 
 function formatDate(iso){
@@ -100,10 +114,18 @@ async function loadRepos(){
 
     const repos = await res.json();
 
-    const filtered = repos
-      .filter(r => !r.fork)
-      .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
-      .slice(0, MAX_REPOS);
+    const pinnedLower = PINNED_REPOS.map(n => n.toLowerCase());
+    const pinRank = r => pinnedLower.indexOf(r.name.toLowerCase());
+
+    const pinned = repos
+      .filter(r => pinRank(r) !== -1)
+      .sort((a, b) => pinRank(a) - pinRank(b));
+
+    const rest = repos
+      .filter(r => !r.fork && pinRank(r) === -1)
+      .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
+
+    const filtered = [...pinned, ...rest].slice(0, MAX_REPOS);
 
     if (filtered.length === 0) {
       projectsStatus.textContent = 'Henüz herkese açık bir depo bulunamadı. GitHub profilinden takip edebilirsin.';
@@ -121,22 +143,4 @@ async function loadRepos(){
 
 loadRepos();
 
-/* ---------- Reveal sections on scroll ---------- */
-const revealTargets = document.querySelectorAll('.section');
-
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-
-revealTargets.forEach(section => {
-  section.style.opacity = '0';
-  section.style.transform = 'translateY(24px)';
-  section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-  revealObserver.observe(section);
-});
+// Bölüm belirme ve başlık animasyonları scene.js içinde.

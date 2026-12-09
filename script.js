@@ -143,4 +143,22 @@ async function loadRepos(){
 
 loadRepos();
 
-// Bölüm belirme ve başlık animasyonları scene.js içinde.
+/* ---------- Reveal sections on scroll ---------- */
+const revealTargets = document.querySelectorAll('.section');
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+revealTargets.forEach(section => {
+  section.style.opacity = '0';
+  section.style.transform = 'translateY(24px)';
+  section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  revealObserver.observe(section);
+});
